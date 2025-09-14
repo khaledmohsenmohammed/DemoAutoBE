@@ -1,0 +1,9 @@
+{
+  "name": "{{name}}",
+  "email": "{{email}}",
+  "phone": "{{phone}}",
+  "password": "{{password}}",
+  "social_account_type": "{{social_account_type}}",
+  "social_account_url": "{{social_account_url}}",
+  "type": "{{type}}"
+}

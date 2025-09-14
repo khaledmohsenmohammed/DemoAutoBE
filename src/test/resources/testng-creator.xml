@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Creator Test Suite" verbose="1">
+    
+    <!-- Creator Registration Tests Only -->
+    <test name="Creator Registration Test" preserve-order="true">
+        <classes>
+            <class name="io.kliqapp.qa.tests.CreatorTest"/>
+        </classes>
+    </test>
+    
+</suite>
